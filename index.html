@@ -1,187 +1,92 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ZenitBI - Consultoría en Tecnología, Datos y Ciberseguridad</title>
-  <style>
-    body {
-      font-family: "Segoe UI", Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background-color: #f4f6f8;
-      color: #1f2a36;
-    }
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zenit BI</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  </head>
+  <body class="bg-white text-gray-900 font-sans">
 
-    /* Encabezado */
-    header {
-      background-color: #2C3843;
-      color: white;
-      padding: 15px 60px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
+    <!-- Header -->
+    <header class="flex justify-between items-center px-10 py-6 shadow-sm bg-white">
+      <div class="flex items-center space-x-2">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Brain_icon.svg" alt="logo" class="w-8 h-8">
+        <span class="text-2xl font-semibold text-gray-800">Zenit <span class="text-teal-500">BI</span></span>
+      </div>
+      <nav class="space-x-8 text-gray-700 font-medium">
+        <a href="#inicio" class="hover:text-teal-500">Inicio</a>
+        <a href="#servicios" class="hover:text-teal-500">Servicios</a>
+        <a href="#nosotros" class="hover:text-teal-500">Nosotros</a>
+        <a href="#contacto" class="hover:text-teal-500">Contacto</a>
+      </nav>
+    </header>
 
-    .logo {
-      display: flex;
-      align-items: center;
-    }
+    <!-- Hero -->
+    <section id="inicio" class="flex flex-col md:flex-row justify-between items-center px-10 py-20 max-w-6xl mx-auto">
+      <div class="md:w-1/2 mb-10 md:mb-0">
+        <h1 class="text-4xl md:text-5xl font-extrabold text-gray-800 leading-tight mb-6">
+          Protegemos tus datos,<br> fortalecemos tu confianza
+        </h1>
+        <a href="#servicios" class="inline-block bg-teal-500 text-white font-semibold px-6 py-3 rounded-md hover:bg-teal-600 transition">
+          Conoce nuestros servicios
+        </a>
+      </div>
 
-    .logo img {
-      height: 40px;
-      margin-right: 10px;
-    }
+      <div class="md:w-1/2 flex justify-center">
+        <!-- Imagen cerebro estilo Zenit BI -->
+        <img src="https://cdn-icons-png.flaticon.com/512/6997/6997662.png" alt="IA Icono" class="w-72 md:w-96">
+      </div>
+    </section>
 
-    nav ul {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-    }
-
-    nav ul li {
-      margin-left: 30px;
-    }
-
-    nav ul li a {
-      color: white;
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    nav ul li a:hover {
-      color: #28C7B8;
-    }
-
-    /* Hero */
-    .hero {
-      text-align: center;
-      background: linear-gradient(135deg, #0066cc, #28C7B8);
-      color: white;
-      padding: 100px 20px;
-    }
-
-    .hero h1 {
-      font-size: 2.2em;
-      margin-bottom: 10px;
-    }
-
-    .hero p {
-      font-size: 1.1em;
-    }
-
-    /* Servicios */
-    .servicios {
-      padding: 60px 20px;
-      text-align: center;
-      background-color: white;
-    }
-
-    .servicios h2 {
-      color: #2C3843;
-      margin-bottom: 40px;
-    }
-
-    .cards {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 20px;
-    }
-
-    .card {
-      background-color: #fff;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-      border-radius: 10px;
-      padding: 25px;
-      width: 280px;
-      text-align: left;
-      transition: transform 0.2s;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-    }
-
-    .card h3 {
-      color: #0066cc;
-    }
-
-    /* Footer */
-    footer {
-      background-color: #2C3843;
-      color: white;
-      text-align: center;
-      padding: 25px;
-      font-size: 0.9em;
-      margin-top: 40px;
-    }
-
-    @media (max-width: 768px) {
-      header {
-        flex-direction: column;
-        text-align: center;
-      }
-
-      nav ul {
-        flex-direction: column;
-        margin-top: 10px;
-      }
-
-      nav ul li {
-        margin: 10px 0;
-      }
-    }
-  </style>
-</head>
-
-<body>
-  <!-- Encabezado -->
-  <header>
-    <div class="logo">
-      <img src="logo.png" alt="Logo ZenitBI">
-      <h1>ZenitBI</h1>
-    </div>
-    <nav>
-      <ul>
-        <li><a href="#">Inicio</a></li>
-        <li><a href="#">Servicios</a></li>
-        <li><a href="#">Nosotros</a></li>
-        <li><a href="#">Contacto</a></li>
+    <!-- Servicios -->
+    <section id="servicios" class="px-10 py-16 max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Servicios</h2>
+      <ul class="space-y-3 text-lg text-gray-700">
+        <li>✅ Implementación de la Ley de Protección de Datos Personales (L,PDP)</li>
+        <li>✅ Diagnóstico de cumplimiento</li>
+        <li>✅ Capacitación a empresas y <strong>equipos</strong></li>
+        <li>✅ Auditoría de datos y ciberseguridad</li>
+        <li>✅ Consultoría en gobierno de datos y BI</li>
       </ul>
-    </nav>
-  </header>
+    </section>
 
-  <!-- Hero -->
-  <section class="hero">
-    <h1>Consultoría en Tecnología, Datos y Ciberseguridad</h1>
-    <p>Especialistas en la nueva Ley de Protección de Datos Personales en Chile</p>
-  </section>
+    <!-- Nosotros -->
+    <section id="nosotros" class="px-10 py-16 max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-4">Nosotros</h2>
+      <p class="text-lg text-gray-700 leading-relaxed">
+        En <strong>Zenit BI</strong>, nos especializamos en tecnología y análisis de datos,
+        asegurando el cumplimiento de la ley de protección de datos con un enfoque ético y transparente.
+      </p>
+    </section>
 
-  <!-- Servicios -->
-  <section class="servicios" id="servicios">
-    <h2>Nuestros Servicios</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>Implementación Ley de Protección de Datos</h3>
-        <p>Asesoramos a empresas y organizaciones para cumplir con la nueva normativa chilena, evaluando brechas y diseñando planes de acción.</p>
-      </div>
-      <div class="card">
-        <h3>Gobernanza y Análisis de Datos</h3>
-        <p>Diseñamos estrategias de gestión y calidad de datos para la toma de decisiones basada en evidencia.</p>
-      </div>
-      <div class="card">
-        <h3>Ciberseguridad y Gestión de Riesgos</h3>
-        <p>Evaluación y fortalecimiento de la seguridad informática de tu organización bajo estándares internacionales.</p>
-      </div>
-    </div>
-  </section>
+    <!-- Contacto -->
+    <section id="contacto" class="px-10 py-16 max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Contacto</h2>
+      <form class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <input type="text" placeholder="Nombre" class="border rounded-md p-3 w-full">
+        <input type="text" placeholder="Empresa" class="border rounded-md p-3 w-full">
+        <input type="email" placeholder="Correo" class="border rounded-md p-3 w-full">
+        <textarea placeholder="Mensaje" class="border rounded-md p-3 w-full md:col-span-1 md:row-span-1"></textarea>
+        <div class="md:col-span-2 flex justify-end mt-4">
+          <button type="submit" class="bg-teal-500 hover:bg-teal-600 text-white font-semibold px-8 py-3 rounded-md transition">
+            Enviar
+          </button>
+        </div>
+      </form>
+    </section>
 
-  <!-- Footer -->
-  <footer>
-    <p>© 2025 ZenitBI — Consultoría en Tecnología, Datos y Ciberseguridad</p>
-  </footer>
-</body>
+    <!-- Footer -->
+    <footer class="px-10 py-6 border-t text-sm text-gray-600 flex justify-between items-center">
+      <p>Zenit BI © 2025</p>
+      <div class="space-x-4">
+        <a href="#" class="hover:text-teal-500">Política de Privacidad</a>
+        <a href="#" class="hover:text-teal-500">Términos de Uso</a>
+      </div>
+    </footer>
+
+  </body>
 </html>
+
+
 
