@@ -1,97 +1,168 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ZenitBI | Consultoría en Tecnología y Protección de Datos</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZenitBI - Consultoría en Tecnología, Datos y Ciberseguridad</title>
   <style>
     body {
-      font-family: "Inter", sans-serif;
-      background-color: #f7f9fb;
+      font-family: "Segoe UI", Arial, sans-serif;
       margin: 0;
-      color: #1a1a1a;
+      padding: 0;
+      background-color: #f4f6f8;
+      color: #1f2a36;
     }
+
+    /* Encabezado */
     header {
-      background-color: #001F54;
+      background-color: #2C3843;
       color: white;
-      padding: 20px 40px;
+      padding: 15px 60px;
       display: flex;
       justify-content: space-between;
       align-items: center;
     }
-    header h1 {
-      font-size: 1.5rem;
-      letter-spacing: 1px;
+
+    .logo {
+      display: flex;
+      align-items: center;
     }
-    nav a {
+
+    .logo img {
+      height: 40px;
+      margin-right: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+
+    nav ul li {
+      margin-left: 30px;
+    }
+
+    nav ul li a {
       color: white;
       text-decoration: none;
-      margin-left: 20px;
       font-weight: 500;
     }
+
+    nav ul li a:hover {
+      color: #28C7B8;
+    }
+
+    /* Hero */
     .hero {
       text-align: center;
-      padding: 100px 20px;
-      background: linear-gradient(to right, #004AAD, #007FFF);
+      background: linear-gradient(135deg, #0066cc, #28C7B8);
       color: white;
+      padding: 100px 20px;
     }
-    .hero h2 {
-      font-size: 2.5rem;
-      margin-bottom: 15px;
-    }
-    .hero p {
-      font-size: 1.2rem;
-      opacity: 0.9;
-    }
-    section {
-      padding: 60px 20px;
-      max-width: 1000px;
-      margin: 0 auto;
-    }
-    .services {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
-    }
-    .card {
-      background: white;
-      border-radius: 10px;
-      padding: 25px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    }
-    .card h3 {
-      color: #004AAD;
+
+    .hero h1 {
+      font-size: 2.2em;
       margin-bottom: 10px;
     }
+
+    .hero p {
+      font-size: 1.1em;
+    }
+
+    /* Servicios */
+    .servicios {
+      padding: 60px 20px;
+      text-align: center;
+      background-color: white;
+    }
+
+    .servicios h2 {
+      color: #2C3843;
+      margin-bottom: 40px;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      padding: 25px;
+      width: 280px;
+      text-align: left;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: #0066cc;
+    }
+
+    /* Footer */
     footer {
-      background-color: #001F54;
+      background-color: #2C3843;
       color: white;
       text-align: center;
-      padding: 20px;
-      margin-top: 50px;
+      padding: 25px;
+      font-size: 0.9em;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav ul {
+        flex-direction: column;
+        margin-top: 10px;
+      }
+
+      nav ul li {
+        margin: 10px 0;
+      }
     }
   </style>
 </head>
+
 <body>
+  <!-- Encabezado -->
   <header>
-    <h1>ZenitBI</h1>
+    <div class="logo">
+      <img src="logo.png" alt="Logo ZenitBI">
+      <h1>ZenitBI</h1>
+    </div>
     <nav>
-      <a href="#">Inicio</a>
-      <a href="#">Servicios</a>
-      <a href="#">Nosotros</a>
-      <a href="#">Contacto</a>
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Servicios</a></li>
+        <li><a href="#">Nosotros</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
     </nav>
   </header>
 
-  <div class="hero">
-    <h2>Consultoría en Tecnología, Datos y Ciberseguridad</h2>
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Consultoría en Tecnología, Datos y Ciberseguridad</h1>
     <p>Especialistas en la nueva Ley de Protección de Datos Personales en Chile</p>
-  </div>
+  </section>
 
-  <section>
+  <!-- Servicios -->
+  <section class="servicios" id="servicios">
     <h2>Nuestros Servicios</h2>
-    <div class="services">
+    <div class="cards">
       <div class="card">
         <h3>Implementación Ley de Protección de Datos</h3>
         <p>Asesoramos a empresas y organizaciones para cumplir con la nueva normativa chilena, evaluando brechas y diseñando planes de acción.</p>
@@ -107,8 +178,10 @@
     </div>
   </section>
 
+  <!-- Footer -->
   <footer>
-    <p>© 2025 ZenitBI | Consultoría en Tecnología, Datos y Ciberseguridad</p>
+    <p>© 2025 ZenitBI — Consultoría en Tecnología, Datos y Ciberseguridad</p>
   </footer>
 </body>
 </html>
+
