@@ -4,10 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Zenit BI</title>
-    <!-- Cargamos TailwindCSS desde CDN para estilos rápidos y responsivos -->
+
+    <!-- TailwindCSS CDN -->
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
     <style>
-      /* Color corporativo basado en tu logo */
       :root {
         --verde-zenit: #28C7B8;
       }
@@ -17,16 +18,15 @@
   <body class="bg-white text-gray-900 font-sans">
 
     <!-- 🌐 Encabezado principal -->
-    <header class="flex justify-between items-center px-10 py-6 shadow-sm bg-white">
-      <div class="flex items-center space-x-3">
-        <!-- 🧠 Logo principal: duplicamos su tamaño (antes w-9 → ahora w-18 ≈ 4.5rem) -->
-        <img src="./logo.png" alt="Zenit BI logo" class="w-18 h-18" style="width: 90px; height: 90px;">
-        <!-- Nombre Zenit BI con el BI en color verde -->
+    <header class="flex flex-col md:flex-row md:justify-between md:items-center px-6 md:px-10 py-6 shadow-sm bg-white">
+      <div class="flex items-center justify-between space-x-3 mb-4 md:mb-0">
+        <!-- 🧠 Logo principal -->
+        <img src="./logo.png" alt="Zenit BI logo" style="width: 90px; height: 90px;">
         <span class="text-3xl font-semibold text-gray-800">Zenit <span style="color: var(--verde-zenit)">BI</span></span>
       </div>
 
-      <!-- 🔗 Menú de navegación -->
-      <nav class="space-x-8 text-gray-700 font-medium">
+      <!-- 🔗 Menú de navegación (texto más grande y centrado en móvil) -->
+      <nav class="flex flex-wrap justify-center md:justify-end space-x-6 md:space-x-10 text-gray-700 font-semibold text-lg md:text-xl">
         <a href="#inicio" class="hover:text-teal-500">Inicio</a>
         <a href="#servicios" class="hover:text-teal-500">Servicios</a>
         <a href="#nosotros" class="hover:text-teal-500">Nosotros</a>
@@ -34,56 +34,56 @@
       </nav>
     </header>
 
-    <!-- 🏠 Sección principal (Hero) -->
-    <section id="inicio" class="flex flex-col md:flex-row justify-between items-center px-10 py-20 max-w-6xl mx-auto">
+    <!-- 🏠 Hero principal -->
+    <section id="inicio" class="flex flex-col md:flex-row justify-between items-center px-6 md:px-10 py-16 md:py-20 max-w-6xl mx-auto">
       
       <!-- Texto principal -->
-      <div class="md:w-1/2 mb-10 md:mb-0">
+      <div class="md:w-1/2 mb-10 md:mb-0 text-center md:text-left">
         <h1 class="text-4xl md:text-5xl font-extrabold text-gray-800 leading-tight mb-6">
           Protegemos tus datos,<br> fortalecemos tu confianza
         </h1>
 
-        <!-- 💚 Recuadro verde con texto blanco debajo del título -->
-        <div class="bg-teal-500 text-white font-semibold px-6 py-4 rounded-md w-fit shadow-md">
+        <!-- 💚 Recuadro verde -->
+        <a href="#servicios" class="inline-block bg-teal-500 hover:bg-teal-600 text-white font-semibold px-8 py-4 rounded-md shadow-md transition transform hover:scale-105">
           Conoce nuestros servicios
-        </div>
+        </a>
       </div>
 
-      <!-- Imagen del logo en el hero (centrado y grande) -->
+      <!-- Logo a la derecha (centrado en móvil) -->
       <div class="md:w-1/2 flex justify-center">
-        <img src="./logo.png" alt="Logo Zenit BI" class="w-80 md:w-[28rem] object-contain">
+        <img src="./logo.png" alt="Logo Zenit BI" class="w-56 md:w-[28rem] object-contain">
       </div>
     </section>
 
-    <!-- ⚙️ Sección de Servicios -->
-    <section id="servicios" class="px-10 py-16 max-w-5xl mx-auto">
-      <h2 class="text-2xl font-bold mb-6">Servicios</h2>
-      <ul class="space-y-3 text-lg text-gray-700">
-        <li>✅ Implementación de la Ley de Protección de Datos Personales (L,PDP)</li>
+    <!-- ⚙️ Servicios -->
+    <section id="servicios" class="px-6 md:px-10 py-12 md:py-16 max-w-5xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center md:text-left">Servicios</h2>
+      <ul class="space-y-3 text-lg md:text-xl text-gray-700">
+        <li>✅ Implementación de la Ley de Protección de Datos Personales</li>
         <li>✅ Diagnóstico de cumplimiento</li>
-        <li>✅ Capacitación a empresas y <strong>equipos</strong></li>
+        <li>✅ Capacitación a empresas y equipos</li>
         <li>✅ Auditoría de datos y ciberseguridad</li>
         <li>✅ Consultoría en gobierno de datos y BI</li>
       </ul>
     </section>
 
-    <!-- 🧑‍💼 Sección Nosotros -->
-    <section id="nosotros" class="px-10 py-16 max-w-5xl mx-auto">
-      <h2 class="text-2xl font-bold mb-4">Nosotros</h2>
-      <p class="text-lg text-gray-700 leading-relaxed">
+    <!-- 🧑‍💼 Nosotros -->
+    <section id="nosotros" class="px-6 md:px-10 py-12 md:py-16 max-w-5xl mx-auto text-center md:text-left">
+      <h2 class="text-2xl md:text-3xl font-bold mb-4">Nosotros</h2>
+      <p class="text-lg md:text-xl text-gray-700 leading-relaxed">
         En <strong>Zenit BI</strong>, nos especializamos en tecnología y análisis de datos,
-        asegurando el cumplimiento de la ley de protección de datos con un enfoque ético y transparente.
+        asegurando el cumplimiento de la Ley de Protección de Datos con un enfoque ético, responsable y moderno.
       </p>
     </section>
 
-    <!-- ✉️ Sección Contacto -->
-    <section id="contacto" class="px-10 py-16 max-w-5xl mx-auto">
-      <h2 class="text-2xl font-bold mb-6">Contacto</h2>
+    <!-- ✉️ Contacto -->
+    <section id="contacto" class="px-6 md:px-10 py-12 md:py-16 max-w-5xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center md:text-left">Contacto</h2>
       <form class="grid grid-cols-1 md:grid-cols-2 gap-4">
         <input type="text" placeholder="Nombre" class="border rounded-md p-3 w-full">
         <input type="text" placeholder="Empresa" class="border rounded-md p-3 w-full">
-        <input type="email" placeholder="Correo" class="border rounded-md p-3 w-full">
-        <textarea placeholder="Mensaje" class="border rounded-md p-3 w-full md:col-span-1 md:row-span-1"></textarea>
+        <input type="email" placeholder="Correo" class="border rounded-md p-3 w-full md:col-span-2">
+        <textarea placeholder="Mensaje" class="border rounded-md p-3 w-full md:col-span-2"></textarea>
         <div class="md:col-span-2 flex justify-end mt-4">
           <button type="submit" class="bg-teal-500 hover:bg-teal-600 text-white font-semibold px-8 py-3 rounded-md transition">
             Enviar
@@ -93,8 +93,8 @@
     </section>
 
     <!-- ⚓ Footer -->
-    <footer class="px-10 py-6 border-t text-sm text-gray-600 flex justify-between items-center">
-      <p>Zenit BI © 2025</p>
+    <footer class="px-6 md:px-10 py-6 border-t text-sm md:text-base text-gray-600 flex flex-col md:flex-row justify-between items-center">
+      <p class="mb-2 md:mb-0">Zenit BI © 2025</p>
       <div class="space-x-4">
         <a href="#" class="hover:text-teal-500">Política de Privacidad</a>
         <a href="#" class="hover:text-teal-500">Términos de Uso</a>
